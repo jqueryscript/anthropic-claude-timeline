@@ -6,7 +6,7 @@ Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 on November 9, 2026. T
 
 > [ChatGPT Timeline](https://github.com/jqueryscript/chatgpt-timeline)
 
-Last updated: November 25, 2026
+Last updated: November 26, 2026
 
 ## What This Timeline Covers
 
@@ -243,9 +243,10 @@ Last updated: November 25, 2026
 | November 23, 2026 | [Enterprise Frontier Safeguards](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards) opened in public beta for eligible customers. It adds automated safety monitoring with zero data retention by storing encrypted copies of prompts and responses in the customer's own cloud storage. |
 | November 23, 2026 | [Claude Opus 4.5](https://platform.claude.com/docs/en/about-claude/model-deprecations) was deprecated on the Claude API, with retirement scheduled for January 22, 2027. Anthropic recommends migrating to Claude Opus 5.5. |
 | November 24, 2026 | [Install as app](https://claude.com/resources/articles/install-as-app) began rolling out in beta across all Claude plans. Users can install supported artifacts as Mac or Windows apps with their own window and icon. With permission, an app can send notifications or add items to the menu bar or system tray. |
-| November 24, 2026 | [Skills over MCP](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) entered public beta in Claude and Claude Code. MCP servers can supply skills alongside their tools. Tasks for background work and Elicitation for requesting user input became generally available on Pro, Max, and Ultra and began rolling out to Team and Enterprise. |
+| November 24, 2026 | [Skills over MCP](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) entered public beta in Claude and Claude Code. MCP servers can provide skills alongside their tools, and Claude loads them when needed. The beta is on by default for Pro, Max, and Ultra. Team admins can enable it, and Enterprise access was announced for a later date. Tasks let servers run work in the background, while Elicitation lets servers ask users for input during a tool call. Both became generally available on Pro, Max, and Ultra and began rolling out to Team and Enterprise. Anthropic also announced that the MCP File Uploads extension would roll out later in Claude and Claude Code. |
 | November 24, 2026 | [Connector file transfers](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them) began rolling out in beta. Claude can send files to supported connected apps and save files from them. The rollout includes Pro, Max, and Ultra, as well as Team and Enterprise organizations whose owners enable the feature. |
 | November 24, 2026 | [Monthly recaps](https://support.claude.com/en/articles/15672559-see-your-monthly-recap) came out of beta for Free, Pro, Max, and Ultra on the web, desktop, and mobile. The Reflect page can now include activity from Claude Code sessions and Claude Cowork tasks in the cloud. |
+| November 25, 2026 | [Claude Code 2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) added beta support for skills from MCP servers. They appear in the slash menu as `server:skill`. The release also added a hook that can block inline shell commands when a skill or command loads. |
 
 ## Latest Claude Model
 
@@ -254,6 +255,8 @@ Claude Fable 5.2, released on November 9, 2026, is the latest generally availabl
 Claude Haiku 5.5 remains the latest Haiku release for high-volume tasks. For prompts up to 100,000 tokens, it costs $0.10 per million input tokens, $0.50 per million output tokens, and $0.01 per million cache reads. For longer prompts, the rates are $0.50, $2.50, and $0.05, respectively.
 
 The current model comparison features Haiku 5.5, Sonnet 5.5, Opus 5.5, and Fable 5.2. Approved organizations can apply for Mythos 5.2 through the Cyber Verification Program or the Life Sciences Verification Program. Both models have a 1M-token context window, up to 128K output tokens, and always-on adaptive thinking. Standard API rates are $8 per million input tokens, $40 per million output tokens, and $0.20 per million cache reads.
+
+[Claude Sonnet 4.6](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector) is scheduled to leave the model selector for chat and Cowork on Free, Pro, Max, and Ultra on December 8, 2026. It remains available in Claude Code, on Team and Enterprise plans, and through the API. Anthropic recommends Sonnet 5.5 for affected users.
 
 ## Source Article
 

@@ -6,7 +6,7 @@ Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 on November 9, 2026. T
 
 > [ChatGPT Timeline](https://github.com/jqueryscript/chatgpt-timeline)
 
-Last updated: November 26, 2026
+Last updated: December 1, 2026
 
 ## What This Timeline Covers
 
@@ -247,6 +247,14 @@ Last updated: November 26, 2026
 | November 24, 2026 | [Connector file transfers](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them) began rolling out in beta. Claude can send files to supported connected apps and save files from them. The rollout includes Pro, Max, and Ultra, as well as Team and Enterprise organizations whose owners enable the feature. |
 | November 24, 2026 | [Monthly recaps](https://support.claude.com/en/articles/15672559-see-your-monthly-recap) came out of beta for Free, Pro, Max, and Ultra on the web, desktop, and mobile. The Reflect page can now include activity from Claude Code sessions and Claude Cowork tasks in the cloud. |
 | November 25, 2026 | [Claude Code 2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) added beta support for skills from MCP servers. They appear in the slash menu as `server:skill`. The release also added a hook that can block inline shell commands when a skill or command loads. |
+| November 25, 2026 | Anthropic reported that the [Messages API migration to Rust](https://www.anthropic.com/research/migrating-api-to-rust) cut median time to first token by about 20% and CPU use per request by about 70%. Public traffic moved to Rust in September without service downtime. |
+| November 30, 2026 | The redesigned [Claude Projects](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise) entered beta on Team and Enterprise. A coordinator chat assigns work to parallel threads that follow the project's instructions, and cloud threads share project memory. Classic projects remain available. The beta is scheduled to start turning on by default for eligible Team organizations on December 9, 2026, unless an owner opts out. Enterprise owners must enable it. |
+| November 30, 2026 | The [Claude Enterprise Analytics API](https://platform.claude.com/docs/en/release-notes/overview#november-30-2026) added daily usage reporting for the redesigned projects. The Compliance API also added access to the new projects and their remote sessions. |
+| November 30, 2026 | [Claude Mythos 5.2](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud) became available through Amazon Bedrock in AWS GovCloud (US) for approved U.S. public-sector security teams. The Cyber Verification Program also expanded to cover Claude Opus 5.5 and Claude Sonnet 5.5 in that region. |
+| November 30, 2026 | [Claude Sonnet 4.5](https://platform.claude.com/docs/en/about-claude/model-deprecations) retired from the Claude API. Anthropic recommends Claude Sonnet 5.5. |
+| November 30, 2026 | Anthropic removed [fast mode for Claude Opus 4.8](https://platform.claude.com/docs/en/release-notes/overview#november-30-2026) from the Claude API. The model remains available at standard speed. Anthropic recommends Claude Opus 5.5 for fast mode. |
+| November 30, 2026 | [Claude Code 2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) added repository-level `REVIEW.md` instructions for local `/code-review` and let Claude stop one agent in a workflow while the others continue. |
+| December 1, 2026 | The [unified Chat and Cowork experience](https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization) was scheduled to turn on by default for eligible Team organizations whose owners had left the setting unchanged. This rollout requires cloud code execution and file creation and excludes organizations with zero data retention. |
 
 ## Latest Claude Model
 
